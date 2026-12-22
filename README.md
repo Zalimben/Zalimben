@@ -1,6 +1,6 @@
 <h1> Hi there 👋! </h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zalimben&label=Profile%20views&color=0e75b6&style=flat" alt="zalimben" /> 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=zalimben&label=Profile%20views&color=0e75b6&style=flat" alt="zalimben" /> </p>
 
 My name is Saúl Zalimben, Software Engineer from <img src="https://cdn-icons-png.flaticon.com/512/197/197376.png" width="13" alt="Paraguay"/> <b>Paraguay</b>.
 
@@ -10,7 +10,7 @@ My work connects software design and computer science foundations with practical
 
 Explore my engineering work, educational resources, and publications.
 
-Love teaching, writing and share what I know… and coffe, I love coffe. :coffee:
+Love teaching, writing and share what I know… and coffee, I love coffee. :coffee:
 
 
 <h3 align="left">Connect with me</h3>
